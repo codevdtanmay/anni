@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forever with Shreya 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<audio id="globalMusic" src="media/love.mp3" loop></audio>
+<body>
+<div class="bg1-image"></div>
+<div class="stars"></div>
+
+<section class="letter-section">
+  <h1 style="font-family: fantasy;">My Dearest Cutie 💖</h1>
+
+  <div class="letter-box">
+    <p id="typewriter"></p>
+  </div>
+
+  <h2 class="question" style="font-family: cursive;">
+    Will you stay with me forever, Shreya? 😌💍
+  </h2>
+
+  <div class="buttons">
+   <button class="glow-btn" onclick="startMusic(); yesAnswer()">YES ❤️</button>
+    <button id="noBtn" class="ghost-btn" onmouseover="moveNo()">No 🙈</button>
+  </div>
+
+  <div id="finalMessage" class="hidden">
+  <p>
+    You are my today, my tomorrow, and every forever after.  
+    I love you endlessly, Shreya ❤️
+  </p>
+
+  <button class="glow-btn" onclick="startSlideshow()">
+    Watch Our Story 🎞️
+  </button>
+</div>
+
+<!-- SLIDESHOW -->
+<div id="slideshow" class="slideshow" style="display:none;">
+  <div class="slideshow-bg" id="slideshowBg"></div>
+  <div class="slideshow-hearts"></div>
+  <img id="slideImage">
+</div>
+
+<div id="endScreen" class="end-screen" style="display:none;">
+  <p id="endTypewriter"></p>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
